@@ -84,7 +84,7 @@ h1 span { color: #D4E4FF; }
 .social-heading h2 { margin-bottom: 0; font-size: clamp(26px, 4vw, 38px); }
 .social-heading h2 a { color: var(--team-white); text-decoration: none; }
 .social-heading h2 a:hover { text-decoration: underline; text-underline-offset: 5px; }
-.instagram-icon { font-family: Arial, sans-serif; font-size: .95em; }
+.instagram-icon { margin-right: .2em; font-family: Arial, sans-serif; font-size: .95em; }
 .carousel-controls { display: flex; gap: 8px; }
 .carousel-button { width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 50%; color: var(--team-blue); background: var(--team-white); cursor: pointer; font-size: 19px; }
 .carousel-button:hover { color: var(--team-white); border-color: var(--team-blue); background: var(--team-blue); }

@@ -15,6 +15,7 @@ html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); background: var(--team-blue); font-family: var(--font-body); line-height: 1.6; }
 a { color: inherit; }
 button { font: inherit; }
+img, iframe { max-width: 100%; }
 .page-width { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
 
 .skip-link { position: absolute; top: 8px; left: 8px; z-index: 5; padding: 10px 14px; transform: translateY(-160%); color: var(--team-white); background: #003A8C; }
@@ -32,7 +33,7 @@ button { font: inherit; }
 
 .hero { min-height: calc(100svh - 82px); padding-block: clamp(30px, 4vh, 42px) 44px; position: relative; }
 .hero h1 { margin-bottom: clamp(20px, 2.5vh, 30px); text-align: center; font-size: clamp(64px, 9vw, 112px); }
-.hero-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(32px, 7vw, 92px); }
+.hero-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(32px, 7vw, 92px); }
 .hero-copy { display: grid; align-content: center; }
 .hero-copy .intro-card { padding: 10px 0 14px; }
 .hero-copy .offer-card { padding-left: 0; border-top: 1px solid var(--line); border-left: 0; }
@@ -215,10 +216,6 @@ h1 span { color: #D4E4FF; }
 .netball-button { width: 250px; }
 .social-link { margin-top: 20px; }
 .social-link:hover, .netball-button:hover { transform: translateY(-2px); background: #EAF1FC; }
-.netball-icon { width: 42px; height: 42px; position: relative; flex: 0 0 auto; overflow: hidden; border: 2px solid #003A8C; border-radius: 50%; background: #F1E7D5; box-shadow: inset -4px -3px 0 rgba(0,0,0,.12); }
-.netball-icon::before, .netball-icon::after { position: absolute; top: -8px; width: 18px; height: 52px; border: 2px solid #003A8C; border-radius: 50%; content: ""; }
-.netball-icon::before { left: 3px; transform: rotate(35deg); }
-.netball-icon::after { right: 3px; transform: rotate(-35deg); }
 .email-icon, .instagram-button-icon { width: 42px; height: 42px; display: grid; flex: 0 0 auto; place-items: center; border: 2px solid #003A8C; border-radius: 50%; color: #003A8C; background: #F1E7D5; }
 .email-icon svg, .instagram-button-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.7; }
 
@@ -234,11 +231,14 @@ h1 span { color: #D4E4FF; }
 .calendar-embed iframe { display: block; width: 100%; height: 600px; border: 0; }
 
 @media (max-width: 760px) {
-  .home-session { align-items: flex-start; flex-direction: column; }
   .join-welcome { grid-template-columns: 86px 1fr; column-gap: 20px; padding-block: 14px 42px; }
   .join-page-logo { width: 82px; height: 82px; }
   .find-us-grid { grid-template-columns: 1fr; }
   .community-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 900px) {
+  .home-session { align-items: flex-start; flex-direction: column; }
 }
 
 @media (max-width: 480px) {
